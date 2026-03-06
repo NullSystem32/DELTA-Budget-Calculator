@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delta Revenue Manager</title>
+    <link rel="icon" type="image/png" href="Icon.png">
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="delta-background"></div>
+    <div class="container" id="capture-area">
+        <div class="header-section">
+            <div class="title-group">
+                <h1 class="title">DELTA Devs</h1>
+                <span id="header-budget-display" class="header-budget"></span>
+            </div>
+
+            <div class="toolbar no-export">
+                <div class="tool-group">
+                    <label>Total Budget</label>
+                    <input type="number" id="total-money" placeholder="$ 0.00" min="0" step="0.01">
+                </div>
+
+                <div class="tool-group">
+                    <label>New Group</label>
+                    <div class="input-row">
+                        <input type="text" id="new-group-name" placeholder="Group Name">
+                        <input type="number" id="new-group-perc" placeholder="%" style="width: 70px;">
+                        <button id="addGroupBtn">Add</button>
+                    </div>
+                </div>
+
+                <div class="tool-group">
+                    <label>Database</label>
+                    <button id="syncBtn">Link File (.txt / .json)</button>
+                    <span id="sync-status" class="status-loose">Disconnected</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="groups-container">
+            <!-- Gerado pelo JS -->
+        </div>
+
+        <div class="discord-publisher no-export">
+            <h2 class="section-title">Discord Publisher</h2>
+            <div class="discord-controls-inline">
+                <div class="tool-group" style="flex:1">
+                    <label>Webhook URL</label>
+                    <input type="password" id="webhook-url-input" placeholder="https://discord.com/api/webhooks/...">
+                </div>
+                <button id="publish-btn" class="discord-btn">Publish Content</button>
+            </div>
+        </div>
+
+        <div class="export-footer">
+            <div id="export-timestamp"></div>
+            <div>Delta Devs</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
